@@ -41,9 +41,4 @@ O **LSTM** apresentou desempenho significativamente melhor que o Prophet neste d
 1. Abra o notebook **`TimeSeries.ipynb`** na raiz do repositório.  
 2. Execute as células em ordem para reproduzir os resultados.  
 
-## Referências
-
-- [Prophet — Forecasting Time Series Data](https://towardsdatascience.com/forecasting-time-series-data-with-prophet-2f6cc7a5f0f0)  
-- [Understanding LSTM Networks — Colah’s Blog](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)  
-- [Time Series Forecasting with LSTM — Medium](https://towardsdatascience.com/time-series-forecasting-with-lstm-2f2b6a9a34a7)
 
